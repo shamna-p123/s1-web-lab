@@ -1,0 +1,17 @@
+ <html>
+<body>
+<h1>Strings</h1>
+<script>
+var s1="Welcome to JS Programming"
+document.writeln(s1,"<br>")
+
+document.writeln("Slice() ",s1.slice(0,7),"<br>")
+document.writeln("Slice() ",s1.slice(10),"<br>")
+
+//Substring(), Substr() and Replace()
+document.writeln("Substring() ",s1.substring(0,12,),"<br>")//will not accept negative index
+document.writeln("Substr() ",s1.substr(0,10),"<br>")//will accept the negative index
+document.writeln("Replace() ",s1.replace("JS","Java Script"),"<br>")//will replace only first occurance
+</script>
+</body>
+</html>

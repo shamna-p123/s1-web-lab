@@ -1,0 +1,27 @@
+<html>
+<head>
+<body>
+<h2>STUDENTS LIST</h2>
+<table border="2">
+<tr>
+<th colspan="2">NAME</th>
+<th>CLASS</th>
+</tr>
+<tr>
+<td>ABI</td>
+<td>AJI</td>
+<td>8A</td>
+</tr>
+<tr>
+<td>ANU</td>
+<td rowspan="2">8B</td>
+</tr>
+<tr>
+<td colspan="2">JON</td>
+</tr>
+</table>
+
+</body>
+</html>
+
+

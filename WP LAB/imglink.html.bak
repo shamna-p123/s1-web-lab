@@ -1,0 +1,7 @@
+<html>
+<body>
+<h3>image as link</h3>
+<p>click below</p>
+<a href="https://en.wikipedia.org/wiki/Rose"><img src="flwr.jpg" width="300" height="300">
+</body>
+</html>

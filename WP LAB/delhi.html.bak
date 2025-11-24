@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Delhi</title>
+
+    <link rel="stylesheet" href="ext.css">
+    <style>
+ p.description {
+            color: chocolate;
+            font-family: 'Snell Roundhand', cursive;
+            font-size: 18px;
+        }
+
+        ol {
+            color: crimson;
+            font-family: 'Snell Roundhand', cursive;
+        }
+
+        p.heading {
+            color: brown;
+            font-family: 'Arial Black';
+        }
+
+        ul {
+            color: green;
+            font-family: 'OCR A Std', monospace;
+        }
+
+        dt {
+            color: brown;
+            font-family: 'Arial Black';
+        }
+
+        dd {
+            color: crimson;
+            font-family: 'Snell Roundhand', cursive;
+        }
+		 table
+     {
+      border-collapse: collapse;
+      width: 30%;
+     }
+ th, td 
+     {
+     border: 1px solid #ddd;
+     padding: 8px;
+     text-align: left;
+     }
+ th
+    {
+     background-color: red;
+     color: white;
+    }
+ tr:nth-child(even)
+    {
+     background-color: #f2f2f2;
+    }
+ tr:hover
+    {
+     background-color: #ddd;
+    }
+    </style>
+</head>
+
+<body style=" background-color:antiquewhite;">
+    <h1>DELHI</h1>
+    <p class="description" style="font-size:20px;">Delhi, city and national capital, and union territory, north-central India.</p>
+
+    <ol>
+        <li>Old Delhi, in the north.</li>
+        <li>New Delhi, in the south.</li>
+    </ol>
+
+    <p class="heading">Historical Places</p>
+
+    <ul type="square">
+        <li>India Gate</li>
+        <li>Raj Ghat</li>
+    </ul>
+
+    <dl>
+        <dt>India Gate</dt>
+        <dd>Prominent war memorial dedicated to soldiers who died in World War I and the Third Anglo-Afghan War.</dd>
+
+        <dt>Raj Ghat</dt>
+        <dd>A memorial to Mahatma Gandhi.</dd>
+    </dl>
+	<table>
+  <thead>
+ <tr>
+ <th>RegNo</th>
+ <th>Name</th>
+ <th>Marks</th>
+ </tr>
+ </thead>
+ <tbody>
+ <tr>
+ <td>1234</td>
+ <td>Nia</td>
+ <td>98</td>
+ </tr>
+ <tr>
+ <td>4343</td>
+ <td>Lee</td>
+ <td>95</td>
+ </tr>
+ <tr>
+ <td>3663</td>
+ <td>Zia</td>
+ <td>88</td>
+ </tr>
+ <tr>
+ <td>1122</td>
+ <td>Ria</td>
+ <td>78</td>
+ </tr>
+ </tbody>
+ </table>
+ </body>
+ </html>
+</body>
+</html>

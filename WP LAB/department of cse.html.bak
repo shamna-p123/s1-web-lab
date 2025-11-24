@@ -1,0 +1,16 @@
+<html>
+<head>
+<title>inline css</title>
+<body style="color:brown;">
+<h1 style="text-align:center;color:red;font-family:Georgia,serif">DEPARTMENT OF CSE</h1>
+<p style="color:green;font-family:Arial;">Welcome to the Department of Computer Science and Engineering Celebrating 30 Years of Excellence in Education
+The Department of CSE is the largest and most dynamic on campus, fostering an environment that inspires budding engineers, coders, and innovators.</p>
+ <h2 style="color:brown;font-family:courier;">FACULTIES :</h2>
+ <ul style="color:green;font-family:courier;">
+ <li>Madhav Nair</li>
+ <li>Ramya Ram</li>
+ <li>George Varghees</li>
+ </ul>
+ </body>
+ </html>
+

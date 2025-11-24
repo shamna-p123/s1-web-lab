@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registration Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color:pink;
+      margin: 0;
+      padding: 0;
+    }
+
+    h2 {
+      text-align: center;
+      color: #333;
+      margin-top: 30px;
+    }
+
+    form {
+      width: 400px;
+      background-color: #fff;
+      margin: 40px auto;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    label {
+      display: inline-block;
+      width: 120px;
+      font-weight: bold;
+      color: #333;
+      margin-bottom: 5px;
+    }
+
+    input[type="text"],
+    input[type="password"],
+    input[type="number"],
+    input[type="date"],
+    input[type="email"],
+    select,
+    textarea {
+      width: 230px;
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 14px;
+      box-sizing: border-box;
+    }
+
+    textarea {
+      resize: none;
+    }
+
+    fieldset {
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      padding: 10px;
+      margin-bottom: 15px;
+    }
+
+    legend {
+      font-weight: bold;
+      color: #333;
+    }
+
+    input[type="radio"],
+    input[type="checkbox"] {
+      margin-right: 5px;
+    }
+
+    input[type="submit"] {
+      background-color: #007BFF;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      margin-right: 10px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: background-color 0.3s;
+    }
+
+    input[type="submit"]:hover {
+    
+    }
+
+    input[value="cancel"] {
+     
+    }
+
+    input[value="cancel"]:hover {
+    
+    }
+  </style>
+  <script>
+  function validate()
+{
+var name = document.getElementById("nam").value;
+var passwd = document.getElementById("pwd").value;
+var phone = document.getElementById("pno").value;
+if(name == "")
+{
+alert('Name cannot be blank');
+return false;
+}
+else if(!isNaN(name))
+{
+alert('Name required alphabets!');
+return false;
+}
+else if(passwd == "")
+{ alert('Enter a Password');
+ return false;
+}
+
+else if(passwd.length <8)
+{ alert('Password required atleast 8 characters');
+ return false;
+}
+else if(phone == "")
+{
+alert('Enter your phone number!');
+return false;
+}
+else if(isNaN(phone))
+{
+ alert('Invalid Phone Number');
+ return false;
+}
+else if(phone.length !=10)
+{
+alert('Not a Valid Phone Number (need 10 digits)');
+return false;
+}
+else
+{
+alert('Thank You for Registration');
+return true;
+}
+}
+</script>
+
+</head>
+
+<body>
+  <h2>REGISTRATION FORM</h2>
+  <form>
+    <label>NAME</label>
+    <input type="text" name="name"><br><br>
+
+    <label>PASSWORD</label>
+    <input type="password" name="password"><br><br>
+
+    <label>MOBILE</label>
+    <input type="number" name="number"><br><br>
+
+    <label>ADDRESS</label>
+    <textarea id="address" name="address" rows="2" cols="30"></textarea><br><br>
+
+    <label>DOB</label>
+    <input type="date" id="dob"><br><br>
+
+    <label>GENDER</label>
+    <input type="radio" name="gender" value="male"> Male
+    <input type="radio" name="gender" value="female"> Female
+    <input type="radio" name="gender" value="other"> Other<br><br>
+
+    <label>NATIONALITY</label>
+    <select>
+      <option>India</option>
+      <option>Pakistan</option>
+      <option>Nepal</option>
+    </select><br><br>
+
+    <fieldset>
+      <legend>LANGUAGES KNOWN</legend>
+      <label><input type="checkbox" name="language" value="English"> English</label><br>
+      <label><input type="checkbox" name="language" value="Hindi"> Hindi</label><br>
+    </fieldset>
+
+    <label>EMAIL</label>
+    <input type="email" name="email"><br><br>
+
+    <input type="submit" value="submit">
+    <input type="submit" value="cancel">
+  </form>
+</body>
+</html>
